@@ -1,0 +1,56 @@
+# Minha primeira automação — arquivos privados e gerados
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Env
+venv/
+env/
+.venv/
+ENV/
+
+# Build/Dist
+build/
+dist/
+*.spec
+*.exe
+*.msi
+
+# PyInstaller artifacts
+*.manifest
+
+# Local config and secrets
+config_gerador_sesa.json
+.env
+*.pem
+*.key
+
+# Generated documents and logs
+Documentos_Gerados/
+backups/
+logs/
+error_log.txt
+servidores_detectados.txt
+
+# IDEs
+.vscode/
+.idea/
+
+# Tests output
+Tests/pixel_diff_out/
+
+# Misc
+*.db
+*.sqlite3
+
+# Local caches
+*.log
+
+# Keep the example config but ignore the real one
+# (commit config_gerador_sesa.example.json instead)
